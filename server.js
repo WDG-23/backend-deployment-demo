@@ -1,9 +1,8 @@
-import express from 'express';
 import cors from 'cors';
-
+import express from 'express';
 import mongoose from 'mongoose';
-import User from './models/User.js';
 import Post from './models/Post.js';
+import User from './models/User.js';
 
 await mongoose.connect(process.env.MONGO_URI, { dbName: 'sample_mflix' });
 
